@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Dhanush Krishna Uppuluru</title>
+    <meta name="description" content="Project showcase of Dhanush Krishna Uppuluru: AI, web apps and Python projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">DK<span class="dot">.</span></a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html#hero">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#college">College</a></li>
+                    <li><a href="index.html#skills">Skills</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="social.html">Social</a></li>
+                    <li><a href="index.html#academics">Education</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <section id="projects" class="section projects-section showcase-section">
+        <div class="container">
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+            <span class="section-tag">Showcase</span>
+            <h2 class="section-title">My Projects</h2>
+            <p class="showcase-intro">A selection of things I've built: AI-powered apps, web interfaces and Python experiments. Every project links to its source code on GitHub.</p>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+            </div>
+
+            <div class="projects-grid">
+
+                <div class="project-card" data-cat="ai web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-camera-retro"></i></div>
+                        <span class="project-badge">AI / Web</span>
+                    </div>
+                    <h3>Farewell Face Finder</h3>
+                    <p>AI-powered photo gallery that lets students find every farewell photo they appear in by scanning their face with a phone camera.</p>
+                    <ul class="project-features"><li>Live mobile camera face scanner</li><li>Deep-learning recognition (YuNet + SFace ONNX)</li><li>Fast FastAPI backend</li></ul>
+                    <div class="project-tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>FastAPI</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/dhanushkrishna33/project-farewell" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-cat="web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                        <span class="project-badge">Web App</span>
+                    </div>
+                    <h3>InvestFlow</h3>
+                    <p>Stock watchlist and portfolio tracker that runs fully on local demo data, with optional Firebase cloud sync.</p>
+                    <ul class="project-features"><li>SMA / EMA / RSI chart indicators</li><li>Persistent watchlist and holdings (IndexedDB)</li><li>Dark and light themes</li></ul>
+                    <div class="project-tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>IndexedDB</span><span>Firebase</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/dhanushkrishna33/groww-intern" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-cat="web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+                        <span class="project-badge">Web App</span>
+                    </div>
+                    <h3>DK Report Maker</h3>
+                    <p>Generates a complete, formatted B.Tech project or internship report in the ALIET (IT Department, JNTUK) academic format.</p>
+                    <ul class="project-features"><li>Works from a GitHub link or manual input</li><li>Follows official college report format</li><li>Publicly hosted and free to use</li></ul>
+                    <div class="project-tags"><span>TypeScript</span><span>Web App</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/dhanushkrishna33/DKreportmaker" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                        <a href="https://dhanushkrishna33.github.io/DKreportmaker/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-cat="ai python">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-hand-rock"></i></div>
+                        <span class="project-badge">AI / Python</span>
+                    </div>
+                    <h3>Cyber RPS</h3>
+                    <p>Face-off Rock Paper Scissors game with an AI opponent and hand-gesture detection.</p>
+                    <ul class="project-features"><li>Hand-gesture detection</li><li>AI opponent with animated reveals</li><li>Scoreboard, game states and sound effects</li></ul>
+                    <div class="project-tags"><span>Python</span><span>Computer Vision</span><span>Game Logic</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/dhanushkrishna33/handgestures" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-cat="web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-ice-cream"></i></div>
+                        <span class="project-badge">Web App</span>
+                    </div>
+                    <h3>Waffle Wonderland</h3>
+                    <p>Responsive smart-menu website for a gourmet waffle store.</p>
+                    <ul class="project-features"><li>Visual product menu</li><li>Responsive layout</li><li>Interactive front end</li></ul>
+                    <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/dhanushkrishna33/smart-menu" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-cat="python">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-code"></i></div>
+                        <span class="project-badge">Python</span>
+                    </div>
+                    <h3>LeetCode Solutions</h3>
+                    <p>A growing collection of algorithm and data-structure problem solutions.</p>
+                    <ul class="project-features"><li>Roman to Integer</li><li>Valid Number</li><li>Clean, commented Python</li></ul>
+                    <div class="project-tags"><span>Python</span><span>DSA</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/dhanushkrishna33/leetcode-solutions" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-more">
+                <a href="https://github.com/dhanushkrishna33?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary">View All Repositories <i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="copyright">&copy; 2026 Dhanush Krishna Uppuluru. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/dhanushkrishna33" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:dhanushkrishnauppuluru07@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.querySelectorAll('.filter-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                var f = btn.dataset.filter;
+                document.querySelectorAll('.project-card').forEach(function (c) {
+                    var show = f === 'all' || c.dataset.cat.split(' ').indexOf(f) !== -1;
+                    c.style.display = show ? '' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

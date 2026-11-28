@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanush Krishna Uppuluru | Portfolio</title>
+    <meta name="description"
+        content="Personal Portfolio of Dhanush Krishna Uppuluru - Student, Software Developer, and IoT Enthusiast.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Sticky Glassmorphic Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#hero" class="logo">DK<span class="dot">.</span></a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#college">College</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="social.html">Social</a></li>
+                    <li><a href="#academics">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Drifting Golden Particles Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="subtitle">Exploring the boundaries of code</span>
+                <h1 class="title">Hi, I'm <br><span class="highlight">Dhanush Krishna</span></h1>
+                <div class="typing-container">
+                    Student Developer & <span class="typewriter-text" id="typing-text"></span>
+                </div>
+                <p class="description">
+                    A passionate student engineer dedicated to crafting sleek digital experiences and writing efficient, clean code. Exploring software engineering, databases, and smart IoT systems.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#about" class="btn btn-outline">Explore Profile</a>
+                    <a href="projects.html" class="btn btn-outline">My Projects</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/dhanushkrishna33" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:dhanushkrishnauppuluru07@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:8309139657" aria-label="Phone">
+                        <i class="fas fa-phone-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll Down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <span class="section-tag">A Closer Look</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image-block">
+                    <div class="profile-img-frame">
+                        <img src="dhanush.jpg" alt="Dhanush Krishna Uppuluru" class="profile-img">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Dhanush Krishna Uppuluru</h3>
+                    <p class="bio-intro">I am an engineering student with a deep interest in software development, data architectures, and embedded electronics.</p>
+                    <p class="bio-body">
+                        My programming journey spans core programming languages like Java, Python, C, and C++. I love blending frontend craftsmanship with strong backend databases, designing lightweight IoT projects, and expanding my problem-solving capabilities every day.
+                    </p>
+                    
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="label">College:</span>
+                            <span class="value">ALIET, Vijayawada</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Primary Stack:</span>
+                            <span class="value">Java, Python, HTML/CSS</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Specialization:</span>
+                            <span class="value">DBMS & IoT Basics</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Location:</span>
+                            <span class="value">Vijayawada, AP, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- College Showcase Section -->
+    <section id="college" class="section college-section">
+        <div class="container">
+            <span class="section-tag">My Institution</span>
+            <h2 class="section-title">Academic Campus</h2>
+            <div class="college-card">
+                <div class="college-img-block">
+                    <img src="college.jpg" alt="Andhra Loyola Institute of Engineering and Technology Campus" class="college-img">
+                </div>
+                <div class="college-info-block">
+                    <span class="inst-tag">B.Tech Engineering Student</span>
+                    <h3>Andhra Loyola Institute of Engineering & Technology</h3>
+                    <p>
+                        Affiliated with JNTUK and approved by AICTE, Andhra Loyola Institute of Engineering and Technology (ALIET) is a premier institute in Vijayawada known for academic excellence and rigorous technical training.
+                    </p>
+                    <p>
+                        Being part of this historic institution has allowed me to cultivate key technical discipline, engage in practical laboratory testing, and build strong fundamentals in computer science, systems design, and electrical automation.
+                    </p>
+                    <div class="college-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Comprehensive Engineering Core</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>Smart Systems & IoT Labs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <span class="section-tag">Expertise</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                
+                <!-- Skill Card: Java -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fab fa-java skill-icon java-icon"></i>
+                        <h3>Java</h3>
+                    </div>
+                    <p>Object-Oriented Programming, Data Structures, Algorithms, robust desktop application fundamentals.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card: Python -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fab fa-python skill-icon python-icon"></i>
+                        <h3>Python</h3>
+                    </div>
+                    <p>Scripting, automations, simple data analysis, and back-end integration prototyping.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 80%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card: C -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-custom-icon c-icon">C</span>
+                        <h3>C Programming</h3>
+                    </div>
+                    <p>Procedural programming, low-level memory allocation, hardware interactions, and structures.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card: C++ -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-custom-icon cpp-icon">C++</span>
+                        <h3>C++ Standard</h3>
+                    </div>
+                    <p>Strong base in Standard Template Library (STL), memory management, and OOP systems.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 78%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card: Front End HTML/CSS -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fab fa-html5 skill-icon html-icon"></i>
+                        <h3>Web Fundamentals</h3>
+                    </div>
+                    <p>Creating highly responsive, semantically structured layouts with vanilla HTML5 and custom modern CSS3.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card: DBMS -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-database skill-icon db-icon"></i>
+                        <h3>DBMS</h3>
+                    </div>
+                    <p>Relational databases, SQL queries, schema structure design, and robust data storage logic.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 82%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card: IoT Basics -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <i class="fas fa-project-diagram skill-icon iot-icon"></i>
+                        <h3>IoT Basics</h3>
+                    </div>
+                    <p>Hardware-software interfacing, microcontroller basics (Arduino/ESP8266), sensor integrations, and edge communication.</p>
+                    <div class="skill-progress-bar">
+                        <div class="progress" style="width: 70%"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="section academics-section">
+        <div class="container">
+            <span class="section-tag">My Timeline</span>
+            <h2 class="section-title">Education & Milestones</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">B.Tech Engineering</span>
+                        <h3>Andhra Loyola Institute of Engineering and Technology</h3>
+                        <p>Pursuing technical excellence in engineering. Diving deep into data structures, operating systems, algorithm design, networking, and microcontrollers.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Core Focus Areas</span>
+                        <h3>Object-Oriented Programming & Databases</h3>
+                        <p>Built several command-line projects in Java/C++ to practice algorithms and mastered schema designs using relational databases with strict database constraints.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Practical Projects</span>
+                        <h3>Web Crafting & IoT Prototyping</h3>
+                        <p>Designing interactive portfolios, web interfaces, and tinkering with smart hardware sensors to establish smart automated IoT routines.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <span class="section-tag">Let's Connect</span>
+            <h2 class="section-title">Get In Touch</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-card">
+                    <div class="contact-icon-block">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Start a Conversation</h3>
+                    <p>Whether you're looking to collaborate on a software project, hire an engineering intern, or just chat about technology—my inbox is always open!</p>
+                    
+                    <div class="contact-details">
+                        <a href="mailto:dhanushkrishnauppuluru07@gmail.com" class="detail-item">
+                            <span class="icon"><i class="fas fa-envelope"></i></span>
+                            <span class="text">dhanushkrishnauppuluru07@gmail.com</span>
+                            <span class="copy-badge" id="copy-email-btn" title="Copy to clipboard"><i class="far fa-copy"></i></span>
+                        </a>
+                        <a href="tel:8309139657" class="detail-item">
+                            <span class="icon"><i class="fas fa-phone-alt"></i></span>
+                            <span class="text">+91 83091 39657</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" class="detail-item">
+                            <span class="icon"><i class="fab fa-linkedin-in"></i></span>
+                            <span class="text">linkedin.com/in/dhanush-krishna-uppuluru</span>
+                        </a>
+                        <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" class="detail-item">
+                            <span class="icon"><i class="fab fa-instagram"></i></span>
+                            <span class="text">instagram.com/dhanuuuu_.7</span>
+                        </a>
+                        <a href="https://github.com/dhanushkrishna33" target="_blank" rel="noopener" class="detail-item">
+                            <span class="icon"><i class="fab fa-github"></i></span>
+                            <span class="text">github.com/dhanushkrishna33</span>
+                        </a>
+                    </div>
+
+                    <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" class="btn btn-primary contact-btn">
+                        Connect On LinkedIn <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="copyright">&copy; 2026 Dhanush Krishna Uppuluru. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/dhanushkrishna33" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:dhanushkrishnauppuluru07@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="tel:8309139657" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+            </div>
+        </div>
+    </footer>
+    <link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+<img src="dhanush.jpg">
+<img src="college.jpg">
+
+</body>
+
+</html>
