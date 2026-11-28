@@ -313,4 +313,22 @@ document.addEventListener('DOMContentLoaded', () => {
         initCanvas();
         animateCanvas();
     }
+
+    // ==========================================
+    // 8. PROJECT FILTERS
+    // ==========================================
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const f = btn.dataset.filter;
+            projectCards.forEach(card => {
+                const show = f === 'all' || card.dataset.cat.split(' ').includes(f);
+                card.style.display = show ? '' : 'none';
+            });
+        });
+    });
+
 });
