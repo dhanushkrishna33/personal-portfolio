@@ -15,8 +15,6 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
     
-    <!-- Main CSS -->
-    <link rel="stylesheet" href="css/style.css">
     
     <!-- Font Awesome (for icons) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -34,7 +32,9 @@
                     <li><a href="#college">College</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    
                     <li><a href="#academics">Education</a></li>
+                    <li><a href="#social">Social</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
                 <div class="hamburger">
@@ -64,12 +64,14 @@
                 <div class="cta-buttons">
                     <a href="#contact" class="btn btn-primary">Get In Touch</a>
                     <a href="#about" class="btn btn-outline">Explore Profile</a>
+                    <a href="#projects" class="btn btn-outline">My Projects</a>
                 </div>
                 <div class="social-links">
                     <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
                     <a href="https://github.com/dhanushkrishna33" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 <a href="mailto:dhanushkrishnauppuluru07@gmail.com" aria-label="Email">
                         <i class="fas fa-envelope"></i>
                     </a>
@@ -258,71 +260,104 @@
         <div class="container">
             <span class="section-tag">My Work</span>
             <h2 class="section-title">Projects</h2>
+            <p class="showcase-intro">AI-powered apps, web interfaces and Python experiments I've built. Every project links to its source code on GitHub.</p>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+            </div>
+
             <div class="projects-grid">
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-camera-retro"></i></div>
+                <div class="project-card" data-cat="ai web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-camera-retro"></i></div>
+                        <span class="project-badge">AI / Web</span>
+                    </div>
                     <h3>Farewell Face Finder</h3>
-                    <p>AI-powered photo gallery that lets students find every farewell photo they appear in by scanning their face with a phone camera. Uses deep-learning face recognition (YuNet + SFace ONNX) behind a FastAPI backend.</p>
+                    <p>AI-powered photo gallery that lets students find every farewell photo they appear in by scanning their face with a phone camera.</p>
+                    <ul class="project-features"><li>Live mobile camera face scanner</li><li>Deep-learning recognition (YuNet + SFace ONNX)</li><li>Fast FastAPI backend</li></ul>
                     <div class="project-tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind</span><span>FastAPI</span></div>
                     <div class="project-links">
                         <a href="https://github.com/dhanushkrishna33/project-farewell" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                <div class="project-card" data-cat="web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                        <span class="project-badge">Web App</span>
+                    </div>
                     <h3>InvestFlow</h3>
-                    <p>Stock watchlist and portfolio tracker with SMA / EMA / RSI indicators, dark and light themes, and persistent data. Runs fully on local demo data (IndexedDB), with optional Firebase cloud sync.</p>
+                    <p>Stock watchlist and portfolio tracker that runs fully on local demo data, with optional Firebase cloud sync.</p>
+                    <ul class="project-features"><li>SMA / EMA / RSI chart indicators</li><li>Persistent watchlist and holdings (IndexedDB)</li><li>Dark and light themes</li></ul>
                     <div class="project-tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>IndexedDB</span><span>Firebase</span></div>
                     <div class="project-links">
                         <a href="https://github.com/dhanushkrishna33/groww-intern" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+                <div class="project-card" data-cat="web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+                        <span class="project-badge">Web App</span>
+                    </div>
                     <h3>DK Report Maker</h3>
-                    <p>Generates a complete, formatted B.Tech project or internship report following the ALIET (IT Department, JNTUK) academic format, from a GitHub link or manual input.</p>
+                    <p>Generates a complete, formatted B.Tech project or internship report in the ALIET (IT Department, JNTUK) academic format.</p>
+                    <ul class="project-features"><li>Works from a GitHub link or manual input</li><li>Follows official college report format</li><li>Publicly hosted and free to use</li></ul>
                     <div class="project-tags"><span>TypeScript</span><span>Web App</span></div>
                     <div class="project-links">
                         <a href="https://github.com/dhanushkrishna33/DKreportmaker" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
-                        <a href="https://dhanushkrishna33.github.io/DKreportmaker/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live</a>
+                        <a href="https://dhanushkrishna33.github.io/DKreportmaker/" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Live Demo</a>
                     </div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-hand-rock"></i></div>
+                <div class="project-card" data-cat="ai python">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-hand-rock"></i></div>
+                        <span class="project-badge">AI / Python</span>
+                    </div>
                     <h3>Cyber RPS</h3>
-                    <p>Face-off Rock Paper Scissors game with an AI opponent, game-state engine, scoreboard, sound effects, and hand-gesture detection in Python.</p>
+                    <p>Face-off Rock Paper Scissors game with an AI opponent and hand-gesture detection.</p>
+                    <ul class="project-features"><li>Hand-gesture detection</li><li>AI opponent with animated reveals</li><li>Scoreboard, game states and sound effects</li></ul>
                     <div class="project-tags"><span>Python</span><span>Computer Vision</span><span>Game Logic</span></div>
                     <div class="project-links">
                         <a href="https://github.com/dhanushkrishna33/handgestures" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-ice-cream"></i></div>
+                <div class="project-card" data-cat="web">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-ice-cream"></i></div>
+                        <span class="project-badge">Web App</span>
+                    </div>
                     <h3>Waffle Wonderland</h3>
-                    <p>Responsive smart-menu website for a gourmet waffle store, with a visual product menu and interactive front end.</p>
+                    <p>Responsive smart-menu website for a gourmet waffle store.</p>
+                    <ul class="project-features"><li>Visual product menu</li><li>Responsive layout</li><li>Interactive front end</li></ul>
                     <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
                     <div class="project-links">
                         <a href="https://github.com/dhanushkrishna33/smart-menu" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                 </div>
 
-                <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-code"></i></div>
+                <div class="project-card" data-cat="python">
+                    <div class="project-top">
+                        <div class="project-icon"><i class="fas fa-code"></i></div>
+                        <span class="project-badge">Python</span>
+                    </div>
                     <h3>LeetCode Solutions</h3>
-                    <p>A growing collection of algorithm and data-structure problem solutions in Python, such as Roman to Integer and Valid Number.</p>
+                    <p>A growing collection of algorithm and data-structure problem solutions.</p>
+                    <ul class="project-features"><li>Roman to Integer</li><li>Valid Number</li><li>Clean, commented Python</li></ul>
                     <div class="project-tags"><span>Python</span><span>DSA</span></div>
                     <div class="project-links">
                         <a href="https://github.com/dhanushkrishna33/leetcode-solutions" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
                     </div>
                 </div>
             </div>
+
             <div class="projects-more">
-                <a href="https://github.com/dhanushkrishna33?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline">View All on GitHub <i class="fab fa-github"></i></a>
+                <a href="https://github.com/dhanushkrishna33?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline">View All Repositories <i class="fab fa-github"></i></a>
             </div>
         </div>
     </section>
@@ -365,6 +400,45 @@
         </div>
     </section>
 
+    <!-- Social Section -->
+    <section id="social" class="section projects-section">
+        <div class="container">
+            <span class="section-tag">Find Me Online</span>
+            <h2 class="section-title">Social Profiles</h2>
+            <p class="showcase-intro">Reach out on LinkedIn for professional connections, follow my Instagram for the personal side, or explore my code on GitHub.</p>
+            <div class="social-grid">
+
+                <div class="social-card linkedin">
+                    <div class="social-card-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <span class="social-handle">Dhanush Krishna Uppuluru</span>
+                    <p>My professional profile: education, skills and internship opportunities. Connect with me for collaborations or opportunities.</p>
+                    <ul class="social-points"><li>Professional network</li><li>Internships and collaborations</li></ul>
+                    <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" rel="noopener" class="social-btn">Connect on LinkedIn <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <div class="social-card instagram">
+                    <div class="social-card-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <span class="social-handle">@dhanuuuu_.7</span>
+                    <p>The more personal side: moments, college life and what I'm up to outside of code. Follow along and say hi.</p>
+                    <ul class="social-points"><li>Personal moments</li><li>College life</li></ul>
+                    <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" class="social-btn">Follow on Instagram <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+
+                <div class="social-card github">
+                    <div class="social-card-icon"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <span class="social-handle">@dhanushkrishna33</span>
+                    <p>All my code in one place: AI apps, web projects and Python experiments, with source code you can browse.</p>
+                    <ul class="social-points"><li>Open-source projects</li><li>Source code and commits</li></ul>
+                    <a href="https://github.com/dhanushkrishna33" target="_blank" rel="noopener" class="social-btn">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section id="contact" class="section contact-section">
         <div class="container">
@@ -393,6 +467,14 @@
                             <span class="icon"><i class="fab fa-linkedin-in"></i></span>
                             <span class="text">linkedin.com/in/dhanush-krishna-uppuluru</span>
                         </a>
+                        <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" class="detail-item">
+                            <span class="icon"><i class="fab fa-instagram"></i></span>
+                            <span class="text">instagram.com/dhanuuuu_.7</span>
+                        </a>
+                        <a href="https://github.com/dhanushkrishna33" target="_blank" rel="noopener" class="detail-item">
+                            <span class="icon"><i class="fab fa-github"></i></span>
+                            <span class="text">github.com/dhanushkrishna33</span>
+                        </a>
                     </div>
 
                     <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" class="btn btn-primary contact-btn">
@@ -409,6 +491,8 @@
             <p class="copyright">&copy; 2026 Dhanush Krishna Uppuluru. All rights reserved.</p>
             <div class="footer-socials">
                 <a href="https://www.linkedin.com/in/dhanush-krishna-uppuluru-4258b23ab/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/dhanushkrishna33" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/dhanuuuu_.7/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 <a href="mailto:dhanushkrishnauppuluru07@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
                 <a href="tel:8309139657" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
             </div>
@@ -419,8 +503,6 @@
 <img src="dhanush.jpg">
 <img src="college.jpg">
 
-    <!-- Scripts -->
-    <script src="js/script.js"></script>
 </body>
 
 </html>
